@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Noor |Frontend Developer</title>
+  <link rel="stylesheet" href="style3.css"/>
+  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet"/>
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+
+</head>
+<body>
+  <!-- Header Section  -->
+  <header class="navbar">
+    <div class="logo">Portfolio</div>
+   <nav>
+  <ul>
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skilles">Skills</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+  <div class="toggle-theme">
+  <input type="checkbox" id="theme-toggle" />
+  <label for="theme-toggle" id="theme-icon">🌙</label>
+</div>
+
+  </header>
+ <!-- Hamburger Button -->
+    <button class="hamburger-btn" aria-label="Menu">
+      <i class="fas fa-bars"></i>
+    </button>
+  </header>
+
+ <!-- Mobile Navigation -->
+  <div class="mobile-nav">
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skilles">Skills</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+  
+  <!-- Overlay -->
+<div class="overlay"></div>
+
+  <!-- Home Section  -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p>Hi there! 👋</p>
+      <h1>I'm <span class="name">Noor</span></h1>
+      <h2 style=" font-weight:600">Frontend Developer<span class="cursor">|</span></h2>
+      <p>Passionate about Desogning beautiful, functional, and user-centered digital experiences. Let's build something amazing together!</p>
+      <div class="buttons">
+        <a href="#contact" class="btn purple">Hire Me</a>
+       
+        <a href="Noor resume (2).pdf" download class="btn outline">Download Resume</a>
+
+      </div>
+      <div class="socials">
+        <a href="https://github.com/CodeByNoor" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub"/></a>
+
+        <a href="https://www.linkedin.com/in/noor-arshad-362608374/" target="_blank" ><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn"/></a>
+
+        <a href="https://www.instagram.com/noor_arshad643/" target="_blank">
+       <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/instagram.svg" alt="Instagram"/>
+      </a>
+      </div>
+    </div>
+    <div class="hero-image">
+
+
+      <img src="noor.jpeg" alt="Profile" />
+
+      <!-- <span class="code-icon">💻</span> -->
+
+    </div>
+  </section>
+
+   <!-- About Section  -->
+<section id="about" class="about-section">
+  <div class="container">
+    <h2 class="section-title">About Me</h2>
+    <p class="section-subtitle">
+      I'm a passionate Frontend Developer with 5+ years of experience creating beautiful,
+      functional, and user-centered digital experiences. I love turning complex problem into
+      simple, beautiful, and intuitive solutions.
+    </p>
+
+    <div class="about-content">
+      <!-- Left Sidebar -->
+      <div class="about-tabs">
+        <button class="tab-btn" data-tab="skills">
+          <span>💻</span> Skills
+        </button>
+        <button class="tab-btn" data-tab="experience">
+          <span>💼</span> Experience
+        </button>
+        <button class="tab-btn active" data-tab="education">
+          <span>🎓</span> Education
+        </button>
+      </div>
+
+      <!-- Right Content -->
+      <div class="tab-panel-content">
+
+        <!-- Education Panel -->
+        <div class="tab-panel active" id="education">
+          <div class="card">
+            <h4>Intermediate in Computer Science</h4>
+            <span class="sub-title">HIDC</span>
+            <span class="year">2022 - 2024</span>
+            <p>Intermediate in Computer Science with focus on Web Technologies</p>
+          </div>
+          <!-- <div class="card">
+            <h4>React Developer Certification</h4>
+            <span class="sub-title">Meta</span>
+            <span class="year">2021</span>
+            <p>Advanced React concepts and best practices</p>
+          </div>
+          <div class="card">
+            <h4>UX Design Certificate</h4>
+            <span class="sub-title">Google</span>
+            <span class="year">2020</span>
+            <p>User experience design principles and methodologies</p>
+          </div> -->
+        </div>
+
+        <!-- Skills Panel -->
+        <div class="tab-panel" id="skills">
+          <div class="card">
+            <h4>HTML, CSS, JavaScript</h4>
+            <p>Strong command over core web technologies with responsive and semantic layouts.</p>
+          </div>
+          <div class="card">
+            <h4>React & Tailwind CSS</h4>
+            <p>Experience with React components, state management, and utility-first styling.</p>
+          </div>
+          <div class="card">
+            <h4>Git & GitHub</h4>
+            <p>Version control using Git and managing codebases through GitHub efficiently.</p>
+          </div>
+        </div>
+
+        <!-- Experience Panel -->
+        <div class="tab-panel" id="experience">
+          <div class="card">
+            <h4>Frontend Developer - Freelance</h4>
+            <span class="sub-title">2024 - Present</span>
+            <p>Built responsive websites and landing pages for clients on linkedin and personal projects.</p>
+          </div>
+          <!-- <div class="card">
+            <h4>Internship - UI Designer</h4>
+            <span class="sub-title">2021</span>
+            <p>Designed mockups and UI components for real-world apps under a senior designer.</p>
+          </div> -->
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- My Projects Section -->
+<section id="projects" class="projects-section">
+  <div class="container">
+    <h2 class="section-title">My Projects</h2>
+    <p class="section-subtitle">
+      Here are some of my recent projects that showcase my skills and experience in frontend development.
+    </p>
+
+    <!-- Filter Buttons -->
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="web">Web App</button>
+      <button class="filter-btn" data-filter="mobile">Mobile App</button>
+      <button class="filter-btn" data-filter="website">Website</button>
+    </div>
+
+    <!-- Project Cards -->
+    
+     <div class="project-cards">
+      <div class="project-card" data-category="web">
+        <span class="badge">Featured</span>
+     <img src="dashboard.jpeg" alt="Placeholder" />
+
+        <span class="category-tag">Web App</span>
+        <h3>E-Commerce Dashboard</h3>
+        <p>A comprehensive admin dashboard with real-time analytics, inventory tracking, and order management.</p>
+        <div class="tech-stack">
+          <span>HTML</span>
+          <span>CSS3</span>
+          <span>JS</span>
+           <a href="resume.pdf" download class="" >Visit</a>
+          
+        </div>
+      </div>
+
+      <div class="project-card" data-category="mobile">
+        <span class="badge">Featured</span>
+      <img src="https://codewithnoor-portfolio.netlify.app/splitter.jpeg" alt="Placeholder" />
+
+        <span class="category-tag">Mobile App</span>
+        <h3>Splitter App</h3>
+        <p>A beautiful Splitter app with functionality and real-time collaboration.</p>
+        <div class="tech-stack">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JS</span>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="website">
+        <span class="badge">Featured</span>
+      <img src="currency.jpeg" alt="Portfolio Website" />
+
+        <span class="category-tag">Website</span>
+        <h3>Currency Converter</h3>
+        <p> A  simple app that converts currencies instantly using real-time exchange rates accurately.</p>
+        <div class="tech-stack">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JS</span>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+
+ <!-- Tech Stack Section -->
+<section class="tech-stack-section" id="skilles">
+  <div class="container">
+    <h2 class="section-title">Tech Stack</h2>
+    <p class="section-subtitle">
+      Here are the technologies and tools I work with to bring ideas to life
+    </p>
+
+    <div class="tech-stack-container">
+      <div class="tech-stack-category">
+        <h3>Frontend</h3>
+        <ul>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" /> HTML5</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" /> CSS3</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" /> JavaScript</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" /> TypeScript</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" /> React</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue.js" /> Vue.js</li>
+        </ul>
+      </div>
+
+      <div class="tech-stack-category">
+        <h3>Styling & UI</h3>
+        <ul>
+      <li>
+  <svg viewBox="0 0 128 128" width="24" height="24">
+    <path fill="#06B6D4" d="M64.004 25.602c-17.067 0-27.73 8.53-32 25.597 6.398-8.531 13.867-11.73 22.398-9.597 4.871 1.214 8.352 4.746 12.207 8.66C72.883 56.629 80.145 64 96.004 64c17.066 0 27.73-8.531 32-25.602-6.399 8.536-13.867 11.735-22.399 9.602-4.87-1.215-8.347-4.746-12.207-8.66-6.27-6.367-13.53-13.738-29.394-13.738zM32.004 64c-17.066 0-27.73 8.531-32 25.602C6.402 81.066 13.87 77.867 22.402 80c4.871 1.215 8.352 4.746 12.207 8.66 6.274 6.367 13.536 13.738 29.395 13.738 17.066 0 27.73-8.53 32-25.597-6.399 8.531-13.867 11.73-22.399 9.597-4.87-1.214-8.347-4.746-12.207-8.66C55.125 71.371 47.863 64 32.004 64zm0 0"></path>
+  </svg>
+  Tailwind CSS
+</li>
+
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" alt="Sass" /> Sass</li>
+          <li><img src="https://styled-components.com/logo.png" alt="Styled Components" class="custom-icon" /> Styled Components</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" alt="Material-UI" /> Material-UI</li>
+          <li><img src="https://gw.alipayobjects.com/zos/rmsportal/KDpgvguMpGfqaHPjicRK.svg" alt="Ant Design" class="custom-icon" /> Ant Design</li>
+          <li><img src="https://raw.githubusercontent.com/chakra-ui/chakra-ui/main/logo/logo-colored@2x.png?raw=true" alt="Chakra UI" class="custom-icon" /> Chakra UI</li>
+        </ul>
+      </div>
+
+      <div class="tech-stack-category">
+        <h3>Tools & Workflow</h3>
+        <ul>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" /> Git</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" /> GitHub</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" /> VS Code</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" alt="Figma" /> Figma</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xd/xd-plain.svg" alt="Adobe XD" /> Adobe XD</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" alt="Webpack" /> Webpack</li>
+        </ul>
+      </div>
+
+      <div class="tech-stack-category">
+        <h3>Backend & Database</h3>
+        <ul>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" /> Node.js</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" /> Express</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" /> MongoDB</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" /> PostgreSQL</li>
+          <li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" alt="Firebase" /> Firebase</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Always Learning Section -->
+<section class="learning-section" >
+  <div class="container">
+    <h2 class="section-title">Always Learning</h2>
+    <p class="section-subtitle">
+      Technology evolves rapidly, and I'm committed to staying up-to-date with the latest trends and best practices in web development.
+    </p>
+
+    <div class="learning-logos">
+
+      <!-- Current Skills -->
+      <div class="learning-category">
+        <h3>Mastering</h3>
+        <div class="logo-grid">
+            <div class="tech-logo">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" />
+              <span>HTML5</span>
+            </div>
+            <div class="tech-logo">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" />
+              <span>CSS3</span>
+            </div>
+            <div class="tech-logo">
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+              <span>JavaScript</span>
+            </div>
+          </div>
+
+      </div>
+      
+      <!-- Learning Now -->
+      <div class="learning-category">
+        <h3>Learning Now</h3>
+        <div class="logo-grid">
+          <div class="tech-logo">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+            <span>React</span>
+          </div>
+          <div class="tech-logo">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt="Vue.js" />
+            <span>Vue.js</span>
+          </div>
+          <div class="tech-logo">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" alt="Tailwind CSS" />
+            <span>Tailwind</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Future Interests -->
+      <div class="learning-category">
+        <h3>Exploring Next</h3>
+        <div class="logo-grid">
+          <div class="tech-logo">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" alt="GraphQL" />
+            <span>GraphQL</span>
+          </div>
+          <div class="tech-logo">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" />
+            <span>Docker</span>
+          </div>
+          <div class="tech-logo">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" />
+            <span>Next.js</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+      
+<!-- Testimonials Section -->
+<section class="testimonials-section" id="testimonials">
+      <!-- Slider Controls -->
+     
+  <div class="container">
+        <h2 class="section-title">What People Say</h2>
+        <p class="subtitle section-subtitle">Here's what my clients and colleagues have to say about working with me</p>
+        
+        <div class="testimonial-slider">
+            <div class="slider-container">
+                <div class="testimonial">
+                    <p class="testimonial-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusantium, voluptatibus facere dicta rerum dolores perspiciatis. Quia quisquam veritatis cumque reiciendis impedit assumenda cupiditate ut quibusdam.</p>
+                    <p class="client-name">Emily Rodriguez</p>
+                    <p class="client-title">Startup Founder, InnovatLab</p>
+                </div>
+                
+                <div class="testimonial">
+                    <p class="testimonial-text">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Accusantium, voluptatibus facere dicta rerum dolores perspiciatis. Quia quisquam veritatis cumque reiciendis impedit assumenda cupiditate ut quibusdam.</p>
+                    <p class="client-name">Michael Chen</p>
+                    <p class="client-title">CTO, TechSolutions Inc.</p>
+                </div>
+                
+                <div class="testimonial">
+                    <p class="testimonial-text">Alex delivered exceptional results on our tight deadline. His communication was clear throughout the project, and the final product exceeded our expectations.</p>
+                    <p class="client-name">Sarah Johnson</p>
+                    <p class="client-title">Product Manager, Digital Innovations</p>
+                </div>
+            </div>
+            
+            <div class="slider-dots">
+                <span class="dot active" data-index="0"></span>
+                <span class="dot" data-index="1"></span>
+                <span class="dot" data-index="2"></span>
+            </div>
+            
+            <div class="slider-controls">
+                <button class="slider-btn prev-btn">Previous</button>
+                <button class="slider-btn next-btn">Next</button>
+            </div>
+            
+            <div class="slider-counter">
+                <span class="current-slide">1</span> / <span class="total-slides">3</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+  <!-- Contact Section -->
+<section class="contact-section" id="contact">
+  <div class="container">
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="section-subtitle">
+      Have a project in mind or want to collaborate? I’d love to hear from you.
+      Let’s create something amazing together!
+    </p>
+
+    <div class="contact-grid">
+      <!-- Left Side -->
+      <div class="contact-left">
+      
+
+
+
+
+
+
+    <div class="detail-item">
+    <i class="fas fa-envelope"></i>
+    <div>
+      <strong>Email</strong>
+      <p>noorarshad@gmail.com</p>
+    </div>
+  </div>
+    <div class="detail-item">
+    <i class="fas fa-phone"></i>
+    <div>
+      <strong>Phone</strong>
+      <p>+0000000000</p>
+    </div>
+  </div>
+
+  <div class="detail-item">
+    <i class="fas fa-map-marker-alt"></i>
+    <div>
+      <strong>Location</strong>
+      <p>Lahore,Pakistan</p>
+    </div>
+  </div>
+
+  <div class="detail-item">
+    <i class="fas fa-clock"></i>
+    <div>
+      <strong>Response Time</strong>
+      <p>Within 24 hours</p>
+    </div>
+  </div>
+</div>
+
+    
+
+
+      <!-- Right Side -->
+       <!-- Right Side -->
+<div class="contact-right">
+    <h3>Let's Connect</h3>
+    <p>I'm always open to discussing new opportunities, interesting projects, or just having a chat about web development and design.</p>
+
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/noor-arshad-362608374/" target="_blank" class="social-link linkedin">
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn</span>
+        </a>
+        <a href="https://www.instagram.com/noor_arshad643/" target="_blank" class="social-link instagram">
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+        </a>
+        <a href="https://www.tiktok.com/@web.developer628" target="_blank" class="social-link tiktok">
+            <i class="fab fa-tiktok"></i>
+            <span>TikTok</span>
+        </a>
+    </div>
+
+  
+</div>
+
+
+      
+    </div>
+  </div>
+</section>
+
+
+   
+<!-- Footer Section -->
+<footer class="portfolio-footer">
+  <div class="footer-container">
+    <!-- Contact Info Column -->
+    <div class="footer-column">
+      <div class="contact-item">
+        <h4>Phone</h4>
+        <p>+92 30000 0000</p>
+      </div>
+      
+      <div class="contact-item">
+        <h4>Location</h4>
+        <p>Lahore, Pakistan</p>
+      </div>
+      
+      <div class="contact-item">
+        <h4>Response Time</h4>
+        <p>Within 24 hours</p>
+      </div>
+    </div>
+    
+    <!-- Follow Me Column -->
+    <div class="footer-column">
+      <h4>Follow Me</h4>
+      <div class="social-links">
+        <a href="https://www.linkedin.com/in/noor-arshad-362608374/" target="_blank" class="social-btn linkedin">
+          <i class="fab fa-linkedin"></i>
+          <span>LinkedIn</span>
+        </a>
+          <a href="https://www.tiktok.com/@web.developer628" target="_blank" class="social-btn tiktok">
+          <i class="fab fa-tiktok"></i>
+          <span>TikTok</span>
+        </a>
+        <!-- <a href="https://twitter.com/noorarshad" target="_blank" class="social-btn twitter">
+          <i class="fab fa-twitter"></i>
+          <span>Twitter</span>
+        </a> -->
+        <a href="https://www.instagram.com/noor_arshad643/" target="_blank" class="social-btn instagram">
+          <i class="fab fa-instagram"></i>
+          <span>Instagram</span>
+        </a>
+      
+      </div>
+      
+      <div class="required-field">
+        <p>Please connect with me on social media!</p>
+      </div>
+    </div>
+    
+    <!-- Bio Column -->
+    <div class="footer-column">
+      <div class="bio">
+        <h3>Noor Arshad</h3>
+        <p>Frontend Developer passionate about creating beautiful, functional, and user-centered digital experiences.</p>
+        
+        <!-- <div class="bio-social">
+          <a href="https://github.com/CodeByNoor" target="_blank" class="bio-social-link">
+            <i class="fab fa-github"></i>
+          </a>
+          <a href="https://dribbble.com/noorarshad" target="_blank" class="bio-social-link">
+            <i class="fab fa-dribbble"></i>
+          </a>
+          <a href="https://codepen.io/noorarshad" target="_blank" class="bio-social-link">
+            <i class="fab fa-codepen"></i>
+          </a>
+          <a href="https://behance.net/noorarshad" target="_blank" class="bio-social-link">
+            <i class="fab fa-behance"></i>
+          </a>
+        </div> -->
+      </div>
+      
+      <div class="copyright">
+        <p>© 2024 Noor Arshad. All rights reserved.</p>
+      </div>
+    </div>
+    
+    <!-- Quick Links Column -->
+    <div class="footer-column">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    
+    <!-- Services Column -->
+    <div class="footer-column">
+      <h4>Services</h4>
+      <ul class="footer-services">
+        <li><i class="fas fa-code"></i> Frontend Development</li>
+        <li><i class="fas fa-paint-brush"></i> UI/UX Design</li>
+        <!-- <li><i class="fab fa-react"></i> React Applications</li> -->
+        <li><i class="fas fa-laptop-code"></i> Responsive Website</li>
+      </ul>
+    </div>
+  </div>
+  
+  <div class="windows-activation">
+    <p>Portfolio Built with ❤️ by Noor Arshad</p>
+    <p>Activate Windows <span class="activation-code">(90469) Seq11ngsrkzxesekvate Windows</span></p>
+  </div>
+</footer>
+
+<style>
+.portfolio-footer {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  color: #ecf0f1;
+  padding: 50px 20px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.footer-column {
+  padding: 20px;
+}
+
+.footer-column h4 {
+  color: #3498db;
+  font-size: 18px;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #3498db;
+  display: flex;
+  align-items: center;
+}
+
+.footer-column h4 i {
+  margin-right: 10px;
+}
+
+.contact-item {
+  margin-bottom: 20px;
+}
+
+.contact-item h4 {
+  color: #95a5a6;
+  font-size: 14px;
+  margin-bottom: 5px;
+  border: none;
+  padding: 0;
+}
+
+.contact-item p {
+  color: #ecf0f1;
+  font-size: 16px;
+}
+
+/* Social Links Styles */
+.social-links {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-decoration: none;
+  color: white;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  background: #2c3e50;
+}
+
+.social-btn i {
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+.social-btn span {
+  font-size: 14px;
+}
+
+.social-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.social-btn.linkedin:hover {
+  background: #0077b5;
+}
+
+.social-btn.twitter:hover {
+  background: #1DA1F2;
+}
+
+.social-btn.instagram:hover {
+  background: linear-gradient(45deg, #833AB4, #E1306C, #F77737);
+}
+
+.social-btn.tiktok:hover {
+  background: linear-gradient(45deg, #000000, #25F4EE, #FE2C55);
+}
+
+/* Bio Section */
+.bio h3 {
+  color: #3498db;
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.bio p {
+  color: #bdc3c7;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.bio-social {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.bio-social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #2c3e50;
+  color: #ecf0f1;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 18px;
+}
+
+.bio-social-link:hover {
+  transform: translateY(-3px);
+  background: #3498db;
+}
+
+.required-field {
+  background: rgba(52, 152, 219, 0.1);
+  border: 1px solid #3498db;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 15px;
+}
+
+.required-field p {
+  color: #3498db;
+  margin: 0;
+  font-size: 14px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.required-field p i {
+  margin-right: 8px;
+}
+
+/* Quick Links & Services */
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 12px;
+}
+
+.footer-links a {
+  color: #bdc3c7;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  display: flex;
+  align-items: center;
+}
+
+.footer-links a:hover {
+  color: #3498db;
+  padding-left: 5px;
+}
+
+.footer-links a:before {
+  content: "→";
+  margin-right: 8px;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.footer-links a:hover:before {
+  opacity: 1;
+}
+
+.footer-services {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-services li {
+  color: #bdc3c7;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  padding-left: 10px;
+  border-left: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.footer-services li:hover {
+  border-left-color: #3498db;
+  padding-left: 15px;
+  color: #ecf0f1;
+}
+
+.footer-services li i {
+  margin-right: 10px;
+  color: #3498db;
+  width: 20px;
+}
+
+.copyright {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #34495e;
+  text-align: center;
+  color: #95a5a6;
+  font-size: 14px;
+}
+
+.windows-activation {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  border-top: 1px solid #34495e;
+  color: #95a5a6;
+  font-size: 12px;
+}
+
+.windows-activation p:first-child {
+  color: #ecf0f1;
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.activation-code {
+  font-family: monospace;
+  background: rgba(0, 0, 0, 0.3);
+  padding: 2px 5px;
+  border-radius: 3px;
+  color: #f39c12;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .social-links {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+
+</body>
+</html>
